@@ -1,0 +1,211 @@
+{
+  "title": "La Alegría de Leer",
+  "subtitle": "Método ideovisual para aprender a leer, colorear y escribir",
+  "version": "1.1.0",
+  "author": "Cartilla digital basada en el método ideovisual de Decroly",
+  "language": "es",
+  "lessons": [
+    {
+      "id": "v_a",
+      "category": "Vocales",
+      "title": "La vocal A",
+      "letter": "a",
+      "svg": "a_arbol.svg",
+      "background": "#fff5e6",
+      "image_word": "Árbol",
+      "syllables": [],
+      "words": [
+        {"word": "árbol", "description": "Planta grande con tronco y hojas"},
+        {"word": "amigo", "description": "Compañero de juegos"},
+        {"word": "ama", "description": "Quiere mucho a alguien"}
+      ],
+      "phrase": "El árbol ama la lluvia",
+      "sound": "a_arbol.mp3",
+      "planas": ["a", "a", "a", "a"]
+    },
+    {
+      "id": "v_e",
+      "category": "Vocales",
+      "title": "La vocal E",
+      "letter": "e",
+      "svg": "e_elefante.svg",
+      "background": "#e8f4ff",
+      "image_word": "Elefante",
+      "syllables": [],
+      "words": [
+        {"word": "elefante", "description": "Animal grande con trompa"},
+        {"word": "escuela", "description": "Lugar donde aprendemos"},
+        {"word": "estrella", "description": "Brilla en el cielo de noche"}
+      ],
+      "phrase": "El elefante va a la escuela",
+      "sound": "e_elefante.mp3",
+      "planas": ["e", "e", "e", "e"]
+    },
+    {
+      "id": "v_i",
+      "category": "Vocales",
+      "title": "La vocal I",
+      "letter": "i",
+      "svg": "i_iglesia.svg",
+      "background": "#f0fdf4",
+      "image_word": "Iglesia",
+      "syllables": [],
+      "words": [
+        {"word": "iglesia", "description": "Edificio con torre y campana"},
+        {"word": "isla", "description": "Tierra rodeada de agua"},
+        {"word": "imán", "description": "Atrae metales"}
+      ],
+      "phrase": "La iglesia tiene una campana",
+      "sound": "i_iglesia.mp3",
+      "planas": ["i", "i", "i", "i"]
+    },
+    {
+      "id": "v_o",
+      "category": "Vocales",
+      "title": "La vocal O",
+      "letter": "o",
+      "svg": "o_oso.svg",
+      "background": "#fdf2f8",
+      "image_word": "Oso",
+      "syllables": [],
+      "words": [
+        {"word": "oso", "description": "Animal peludo que come miel"},
+        {"word": "ojo", "description": "Con él vemos el mundo"},
+        {"word": "olla", "description": "Recipiente para cocinar"}
+      ],
+      "phrase": "El oso ve con sus ojos",
+      "sound": "o_oso.mp3",
+      "planas": ["o", "o", "o", "o"]
+    },
+    {
+      "id": "v_u",
+      "category": "Vocales",
+      "title": "La vocal U",
+      "letter": "u",
+      "svg": "u_uva.svg",
+      "background": "#fef3c7",
+      "image_word": "Uva",
+      "syllables": [],
+      "words": [
+        {"word": "uva", "description": "Fruta pequeña y dulce"},
+        {"word": "uña", "description": "Crece en la punta del dedo"},
+        {"word": "uniforme", "description": "Ropa de la escuela"}
+      ],
+      "phrase": "La uva es dulce y morada",
+      "sound": "u_uva.mp3",
+      "planas": ["u", "u", "u", "u"]
+    },
+    {
+      "id": "an_gato",
+      "category": "Animales",
+      "title": "El Gato",
+      "letter": null,
+      "svg": "gato.svg",
+      "background": "#fff5e6",
+      "image_word": "Gato",
+      "syllables": [],
+      "words": [
+        {"word": "gato", "description": "Animal que dice miau"},
+        {"word": "gatito", "description": "Gato pequeño"},
+        {"word": "gata", "description": "Hembra del gato"}
+      ],
+      "phrase": "El gato dice miau",
+      "sound": "gato.mp3",
+      "planas": ["gato", "gato", "gato", "gato"]
+    },
+    {
+      "id": "an_perro",
+      "category": "Animales",
+      "title": "El Perro",
+      "letter": null,
+      "svg": "perro.svg",
+      "background": "#eff6ff",
+      "image_word": "Perro",
+      "syllables": [],
+      "words": [
+        {"word": "perro", "description": "Animal que dice guau"},
+        {"word": "cachorro", "description": "Perro pequeño"},
+        {"word": "perrito", "description": "Perro pequeñito"}
+      ],
+      "phrase": "El perro dice guau",
+      "sound": "perro.mp3",
+      "planas": ["perro", "perro", "perro", "perro"]
+    },
+    {
+      "id": "an_pato",
+      "category": "Animales",
+      "title": "El Pato",
+      "letter": null,
+      "svg": "pato.svg",
+      "background": "#f0fdf4",
+      "image_word": "Pato",
+      "syllables": [],
+      "words": [
+        {"word": "pato", "description": "Ave que dice cuac"},
+        {"word": "patito", "description": "Pato pequeño"},
+        {"word": "pata", "description": "Hembra del pato"}
+      ],
+      "phrase": "El pato nada en el agua",
+      "sound": "pato.mp3",
+      "planas": ["pato", "pato", "pato", "pato"]
+    },
+    {
+      "id": "an_vaca",
+      "category": "Animales",
+      "title": "La Vaca",
+      "letter": null,
+      "svg": "vaca.svg",
+      "background": "#fdf2f8",
+      "image_word": "Vaca",
+      "syllables": [],
+      "words": [
+        {"word": "vaca", "description": "Animal que dice muuu"},
+        {"word": "vaquita", "description": "Vaca pequeña"},
+        {"word": "leche", "description": "La da la vaca"}
+      ],
+      "phrase": "La vaca da leche",
+      "sound": "vaca.mp3",
+      "planas": ["vaca", "vaca", "vaca", "vaca"]
+    },
+    {
+      "id": "an_oveja",
+      "category": "Animales",
+      "title": "La Oveja",
+      "letter": null,
+      "svg": "oveja.svg",
+      "background": "#fef3c7",
+      "image_word": "Oveja",
+      "syllables": [],
+      "words": [
+        {"word": "oveja", "description": "Animal que dice beee"},
+        {"word": "ovejita", "description": "Oveja pequeña"},
+        {"word": "lana", "description": "La da la oveja"}
+      ],
+      "phrase": "La oveja da lana",
+      "sound": "oveja.mp3",
+      "planas": ["oveja", "oveja", "oveja", "oveja"]
+    }
+  ],
+  "next_lessons_roadmap": {
+    "syllables": [
+      "m", "p", "s", "l", "t", "n", "d", "r",
+      "c", "g", "b", "v", "f", "j", "h",
+      "ch", "ll", "y", "z", "x", "k", "w"
+    ],
+    "phrases": [
+      "La mamá ama a la niña",
+      "El pato nada en el agua",
+      "El gato come pescado",
+      "La vaca da leche",
+      "La oveja da lana"
+    ],
+    "categories": [
+      "Vocales (5)",
+      "Sílabas (22 consonantes)",
+      "Animales (10+ según avance)",
+      "Palabras del hogar",
+      "Frases cortas",
+      "Cuentos breves"
+    ]
+  }
+}
