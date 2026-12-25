@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <g stroke="#2a2a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path class="colorable" data-zone="ground" fill="#fff"
+      d="M 20 730 Q 400 710 780 730 L 780 780 L 20 780 Z"/>
+    <path class="colorable" data-zone="frame" fill="#fff"
+      d="M 150 100 L 650 100 L 650 730 L 150 730 Z"/>
+    <path class="colorable" data-zone="panel" fill="#fff"
+      d="M 200 150 L 600 150 L 600 700 L 200 700 Z"/>
+    <path class="colorable" data-zone="panel-top" fill="#fff"
+      d="M 230 180 L 570 180 L 570 400 L 230 400 Z"/>
+    <path class="colorable" data-zone="panel-bottom" fill="#fff"
+      d="M 230 440 L 570 440 L 570 670 L 230 670 Z"/>
+    <circle class="colorable" data-zone="handle" fill="#fff" cx="540" cy="500" r="22"/>
+    <circle cx="540" cy="500" r="8" fill="#2a2a2a" stroke="none"/>
+    <path class="colorable" data-zone="hinge-top" fill="#fff"
+      d="M 190 200 L 210 200 L 210 240 L 190 240 Z"/>
+    <path class="colorable" data-zone="hinge-bottom" fill="#fff"
+      d="M 190 610 L 210 610 L 210 650 L 190 650 Z"/>
+    <path d="M 230 300 L 570 300 M 230 500 L 470 500 M 470 500 L 570 500" stroke-width="2" stroke-dasharray="8 6"/>
+  </g>
+</svg>
