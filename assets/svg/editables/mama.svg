@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <g stroke="#2a2a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path class="colorable" data-zone="ground" fill="#fff"
+      d="M 20 730 Q 400 710 780 730 L 780 780 L 20 780 Z"/>
+    <path class="colorable" data-zone="hair" fill="#fff"
+      d="M 400 130 C 290 130 220 200 220 290 C 220 360 230 410 260 450 C 270 430 280 400 285 370 C 290 390 295 410 300 430 C 320 420 340 420 360 425 L 440 425 C 460 420 480 420 500 430 C 505 410 510 390 515 370 C 520 400 530 430 540 450 C 570 410 580 360 580 290 C 580 200 510 130 400 130 Z"/>
+    <g class="anim-head">
+      <path class="colorable" data-zone="head" fill="#fff"
+        d="M 400 240 C 330 240 290 285 290 350 C 290 415 330 455 400 455 C 470 455 510 415 510 350 C 510 285 470 240 400 240 Z"/>
+      <g class="anim-blink">
+        <ellipse class="colorable" data-zone="eye-l" cx="365" cy="345" rx="16" ry="20" fill="#fff"/>
+        <ellipse class="colorable" data-zone="eye-r" cx="435" cy="345" rx="16" ry="20" fill="#fff"/>
+        <circle cx="367" cy="348" r="7" fill="#2a2a2a" stroke="none"/>
+        <circle cx="437" cy="348" r="7" fill="#2a2a2a" stroke="none"/>
+        <circle cx="363" cy="342" r="2.5" fill="white" stroke="none"/>
+        <circle cx="433" cy="342" r="2.5" fill="white" stroke="none"/>
+      </g>
+      <path d="M 375 405 C 385 418 415 418 425 405" stroke-width="3"/>
+    </g>
+    <path class="colorable" data-zone="dress" fill="#fff"
+      d="M 320 460 C 290 490 265 540 265 600 L 265 720 L 535 720 L 535 600 C 535 540 510 490 480 460 C 460 480 430 490 400 490 C 370 490 340 480 320 460 Z"/>
+    <path class="colorable" data-zone="arm-l" fill="#fff"
+      d="M 285 490 C 260 510 250 560 255 610 C 260 630 275 640 290 635 C 300 620 305 590 305 560 C 305 530 300 505 295 490 Z"/>
+    <path class="colorable" data-zone="arm-r" fill="#fff"
+      d="M 515 490 C 540 510 550 560 545 610 C 540 630 525 640 510 635 C 500 620 495 590 495 560 C 495 530 500 505 505 490 Z"/>
+    <path class="colorable" data-zone="shoe-l" fill="#fff"
+      d="M 270 720 C 255 745 265 770 300 770 C 335 770 360 750 360 720 Z"/>
+    <path class="colorable" data-zone="shoe-r" fill="#fff"
+      d="M 530 720 C 545 745 535 770 500 770 C 465 770 440 750 440 720 Z"/>
+  </g>
+</svg>
