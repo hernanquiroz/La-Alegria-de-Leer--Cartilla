@@ -1,22 +1,20 @@
-# 📖 La Alegría de Leer
 
-Cartilla digital interactiva basada en el método ideovisual de Decroly.
-El niño **observa → colorea → lee → escribe**, con ilustraciones SVG
-originales y planas táctiles + imprimibles.
+## 📄 Licencia
 
-## ✨ Características
+Este proyecto está bajo la **Licencia MIT** — ver el archivo
+[`LICENSE`](LICENSE) para el texto completo.
 
-- 🎨 **Colorear con brocha gradual** por zonas (touch, ratón, stylus)
-- 🐱 **Animación + sonido** al completar cada ilustración
-- ✏️ **Planas de escritura** táctiles y **imprimibles en PDF/papel**
-- 💾 Auto-guardado local del trabajo del niño por lección
-- 📱 Responsive: móvil, tablet, PC y TV grande
-- 🌐 100% open source, sin dependencias externas de pago
+Esto significa que puedes:
+- ✅ Usar en escuelas, hogares y proyectos personales
+- ✅ Modificar y adaptar el código y las ilustraciones
+- ✅ Distribuir copias
+- ✅ Usar comercialmente (con atribución)
 
-## 🚀 Correr en local
+Solo debes:
+- 📌 Mantener el aviso de copyright y la licencia original
+- 📌 No reclamar autoría de la obra original
 
-```bash
-git clone https://github.com/TU_USUARIO/la-alegria-de-leer.git
-cd la-alegria-de-leer
-pip install -r requirements.txt
-streamlit run app.py
+El proyecto se inspira en el método ideovisual de Ovide Decroly
+(dominio público) y en la estructura de cartillas históricas como
+"La Alegría de Leer", sin copiar ni derivar de material protegido.
+Ver [`NOTICE.md`](NOTICE.md) para más detalles.
