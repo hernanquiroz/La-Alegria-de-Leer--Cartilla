@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <g stroke="#2a2a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path class="colorable" data-zone="ground" fill="#fff"
+      d="M 20 700 Q 400 680 780 700 L 780 780 L 20 780 Z"/>
+    <path d="M 100 700 C 106 682 116 678 120 700 M 660 696 C 666 678 676 674 680 696" stroke-width="4"/>
+    <g class="anim-legs">
+      <path class="colorable" data-zone="leg-1" fill="#fff"
+        d="M 300 620 C 290 670 295 720 305 740 L 355 740 C 365 720 370 670 360 620 Z"/>
+      <path class="colorable" data-zone="leg-2" fill="#fff"
+        d="M 380 620 C 372 670 375 720 385 740 L 435 740 C 445 720 448 670 440 620 Z"/>
+      <path class="colorable" data-zone="leg-3" fill="#fff"
+        d="M 465 620 C 458 670 460 720 470 740 L 520 740 C 532 720 535 670 525 620 Z"/>
+      <path class="colorable" data-zone="leg-4" fill="#fff"
+        d="M 545 620 C 538 670 540 720 550 740 L 600 740 C 612 720 615 670 605 620 Z"/>
+      <path d="M 305 740 L 300 755 M 330 740 L 330 758 M 350 740 L 355 755 M 385 740 L 380 755 M 410 740 L 410 758 M 430 740 L 435 755 M 470 740 L 465 755 M 495 740 L 495 758 M 515 740 L 520 755 M 550 740 L 545 755 M 575 740 L 575 758 M 595 740 L 600 755" stroke-width="3"/>
+    </g>
+    <path class="colorable" data-zone="wool-body" fill="#fff"
+      d="M 400 250 C 320 250 265 285 245 340 C 220 355 195 380 190 420 C 185 460 210 495 240 510 C 230 540 245 570 280 585 C 295 620 340 640 400 640 C 460 640 505 620 520 585 C 555 570 570 540 560 510 C 590 495 615 460 610 420 C 605 380 580 355 555 340 C 535 285 480 250 400 250 Z"/>
+    <path d="M 260 385 C 275 400 295 400 310 385 M 340 355 C 355 370 375 370 390 355 M 420 350 C 435 365 455 365 470 350 M 500 375 C 515 390 535 390 550 375 M 240 470 C 260 485 285 485 305 470 M 340 500 C 355 515 375 515 390 500 M 420 495 C 435 510 455 510 470 495 M 505 470 C 525 485 550 485 570 470 M 280 555 C 295 570 315 570 330 555 M 470 555 C 485 570 505 570 520 555" stroke-width="3"/>
+    <g class="anim-head">
+      <path class="colorable" data-zone="ear-l" fill="#fff"
+        d="M 145 300 C 100 295 85 330 100 365 C 115 390 155 385 175 360 Z"/>
+      <path class="colorable" data-zone="ear-r" fill="#fff"
+        d="M 275 300 C 320 295 335 330 320 365 C 305 390 265 385 245 360 Z"/>
+      <path class="colorable" data-zone="head" fill="#fff"
+        d="M 210 240 C 155 240 120 285 120 350 C 120 410 160 455 210 460 C 260 455 300 410 300 350 C 300 285 265 240 210 240 Z"/>
+      <path class="colorable" data-zone="snout" fill="#fff"
+        d="M 210 380 C 175 380 155 405 155 430 C 155 460 180 475 210 475 C 240 475 265 460 265 430 C 265 405 245 380 210 380 Z"/>
+      <ellipse cx="195" cy="425" rx="7" ry="6" fill="#2a2a2a" stroke="none"/>
+      <ellipse cx="225" cy="425" rx="7" ry="6" fill="#2a2a2a" stroke="none"/>
+      <path d="M 210 442 C 210 452 200 455 195 452 M 210 442 C 210 452 220 455 225 452" stroke-width="3"/>
+      <g class="anim-blink">
+        <ellipse class="colorable" data-zone="eye-l" cx="180" cy="325" rx="14" ry="18" fill="#fff"/>
+        <ellipse class="colorable" data-zone="eye-r" cx="240" cy="325" rx="14" ry="18" fill="#fff"/>
+        <circle cx="182" cy="328" r="6" fill="#2a2a2a" stroke="none"/>
+        <circle cx="242" cy="328" r="6" fill="#2a2a2a" stroke="none"/>
+        <circle cx="179" cy="323" r="2.5" fill="white" stroke="none"/>
+        <circle cx="239" cy="323" r="2.5" fill="white" stroke="none"/>
+      </g>
+    </g>
+  </g>
+</svg>
