@@ -209,3 +209,183 @@
     ]
   }
 }
+{
+  "id": "s_ma",
+  "category": "Sílabas",
+  "title": "La sílaba MA",
+  "letter": "ma",
+  "svg": "mama.svg",
+  "background": "#fff0f5",
+  "image_word": "Mamá",
+  "syllables": ["ma", "me", "mi", "mo", "mu"],
+  "words": [
+    {"word": "mamá", "description": "La persona que nos cuida"},
+    {"word": "mesa", "description": "Mueble para comer"},
+    {"word": "misa", "description": "Ceremonia en la iglesia"}
+  ],
+  "phrase": "Mi mamá me ama",
+  "sound": null,
+  "planas": ["mamá", "ma", "ma", "ma"]
+},
+{
+  "id": "s_me",
+  "category": "Sílabas",
+  "title": "La sílaba ME",
+  "letter": "me",
+  "svg": "mesa.svg",
+  "background": "#fef9e7",
+  "image_word": "Mesa",
+  "syllables": ["ma", "me", "mi", "mo", "mu"],
+  "words": [
+    {"word": "mesa", "description": "Mueble con patas para comer"},
+    {"word": "médico", "description": "Persona que cura enfermos"},
+    {"word": "melón", "description": "Fruta dulce grande"}
+  ],
+  "phrase": "La mesa tiene flores",
+  "sound": null,
+  "planas": ["mesa", "me", "me", "me"]
+},
+{
+  "id": "s_mi",
+  "category": "Sílabas",
+  "title": "La sílaba MI",
+  "letter": "mi",
+  "svg": "miel.svg",
+  "background": "#fff8e1",
+  "image_word": "Miel",
+  "syllables": ["ma", "me", "mi", "mo", "mu"],
+  "words": [
+    {"word": "miel", "description": "Endulzante que hacen las abejas"},
+    {"word": "misa", "description": "Ceremonia en la iglesia"},
+    {"word": "mimo", "description": "Cariño con gestos"}
+  ],
+  "phrase": "La miel es dulce",
+  "sound": null,
+  "planas": ["miel", "mi", "mi", "mi"]
+},
+{
+  "id": "s_mo",
+  "category": "Sílabas",
+  "title": "La sílaba MO",
+  "letter": "mo",
+  "svg": "moto.svg",
+  "background": "#f0f8ff",
+  "image_word": "Moto",
+  "syllables": ["ma", "me", "mi", "mo", "mu"],
+  "words": [
+    {"word": "moto", "description": "Vehículo de dos ruedas"},
+    {"word": "mono", "description": "Animal que trepa árboles"},
+    {"word": "mosca", "description": "Insecto que vuela"}
+  ],
+  "phrase": "La moto va rápido",
+  "sound": null,
+  "planas": ["moto", "mo", "mo", "mo"]
+},
+{
+  "id": "s_mu",
+  "category": "Sílabas",
+  "title": "La sílaba MU",
+  "letter": "mu",
+  "svg": "muneca.svg",
+  "background": "#fdf2f8",
+  "image_word": "Muñeca",
+  "syllables": ["ma", "me", "mi", "mo", "mu"],
+  "words": [
+    {"word": "muñeca", "description": "Juguete con forma de persona"},
+    {"word": "muro", "description": "Pared que divide espacios"},
+    {"word": "música", "description": "Sonidos que nos gustan"}
+  ],
+  "phrase": "La muñeca tiene vestido",
+  "sound": null,
+  "planas": ["muñeca", "mu", "mu", "mu"]
+},
+{
+  "id": "s_pa",
+  "category": "Sílabas",
+  "title": "La sílaba PA",
+  "letter": "pa",
+  "svg": "papa.svg",
+  "background": "#eff6ff",
+  "image_word": "Papá",
+  "syllables": ["pa", "pe", "pi", "po", "pu"],
+  "words": [
+    {"word": "papá", "description": "El papá de la familia"},
+    {"word": "pato", "description": "Ave que nada en el estanque"},
+    {"word": "paloma", "description": "Ave blanca que vuela"}
+  ],
+  "phrase": "Mi papá me quiere",
+  "sound": null,
+  "planas": ["papá", "pa", "pa", "pa"]
+},
+{
+  "id": "s_pe",
+  "category": "Sílabas",
+  "title": "La sílaba PE",
+  "letter": "pe",
+  "svg": "pelota.svg",
+  "background": "#f0fdf4",
+  "image_word": "Pelota",
+  "syllables": ["pa", "pe", "pi", "po", "pu"],
+  "words": [
+    {"word": "pelota", "description": "Juguete redondo para jugar"},
+    {"word": "peine", "description": "Para peinar el cabello"},
+    {"word": "perro", "description": "Animal que dice guau"}
+  ],
+  "phrase": "La pelota rueda",
+  "sound": null,
+  "planas": ["pelota", "pe", "pe", "pe"]
+},
+{
+  "id": "s_pi",
+  "category": "Sílabas",
+  "title": "La sílaba PI",
+  "letter": "pi",
+  "svg": "pino.svg",
+  "background": "#f0fdf4",
+  "image_word": "Pino",
+  "syllables": ["pa", "pe", "pi", "po", "pu"],
+  "words": [
+    {"word": "pino", "description": "Árbol alto con hojas en forma de aguja"},
+    {"word": "pipa", "description": "Utensilio pequeño"},
+    {"word": "pirata", "description": "Personaje que navega en barco"}
+  ],
+  "phrase": "El pino es muy alto",
+  "sound": null,
+  "planas": ["pino", "pi", "pi", "pi"]
+},
+{
+  "id": "s_po",
+  "category": "Sílabas",
+  "title": "La sílaba PO",
+  "letter": "po",
+  "svg": "pollo.svg",
+  "background": "#fff7ed",
+  "image_word": "Pollo",
+  "syllables": ["pa", "pe", "pi", "po", "pu"],
+  "words": [
+    {"word": "pollo", "description": "Ave de granja que dice pío"},
+    {"word": "pozo", "description": "Hueco en la tierra con agua"},
+    {"word": "polvo", "description": "Partículas finas que flotan"}
+  ],
+  "phrase": "El pollo pía en el corral",
+  "sound": null,
+  "planas": ["pollo", "po", "po", "po"]
+},
+{
+  "id": "s_pu",
+  "category": "Sílabas",
+  "title": "La sílaba PU",
+  "letter": "pu",
+  "svg": "puerta.svg",
+  "background": "#fef3c7",
+  "image_word": "Puerta",
+  "syllables": ["pa", "pe", "pi", "po", "pu"],
+  "words": [
+    {"word": "puerta", "description": "Entrada a un lugar"},
+    {"word": "puente", "description": "Estructura para cruzar"},
+    {"word": "pulpo", "description": "Animal marino con ocho brazos"}
+  ],
+  "phrase": "La puerta está abierta",
+  "sound": null,
+  "planas": ["puerta", "pu", "pu", "pu"]
+}
