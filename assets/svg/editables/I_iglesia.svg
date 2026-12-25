@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <g stroke="#2a2a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path class="colorable" data-zone="ground" fill="#fff"
+      d="M 20 700 Q 400 680 780 700 L 780 780 L 20 780 Z"/>
+    <path d="M 80 700 C 86 682 96 678 100 700 M 680 696 C 686 678 696 674 700 696" stroke-width="4"/>
+
+    <path class="colorable" data-zone="body" fill="#fff"
+      d="M 220 460 L 580 460 L 580 700 L 220 700 Z"/>
+    <path class="colorable" data-zone="roof" fill="#fff"
+      d="M 200 460 L 400 320 L 600 460 Z"/>
+    <path class="colorable" data-zone="tower" fill="#fff"
+      d="M 330 460 L 330 200 L 470 200 L 470 460 Z"/>
+    <path class="colorable" data-zone="tower-roof" fill="#fff"
+      d="M 315 200 L 400 90 L 485 200 Z"/>
+    <path class="colorable" data-zone="cross" fill="#fff"
+      d="M 395 70 L 405 70 L 405 90 L 425 90 L 425 100 L 405 100 L 405 120 L 395 120 L 395 100 L 375 100 L 375 90 L 395 90 Z"/>
+
+    <path class="colorable" data-zone="door" fill="#fff"
+      d="M 360 700 L 360 580 C 360 545 440 545 440 580 L 440 700 Z"/>
+    <circle cx="425" cy="640" r="5" fill="#2a2a2a" stroke="none"/>
+
+    <path class="colorable" data-zone="window-1" fill="#fff"
+      d="M 365 260 C 365 240 435 240 435 260 L 435 350 C 435 365 365 365 365 350 Z"/>
+    <path class="colorable" data-zone="window-2" fill="#fff"
+      d="M 255 530 C 255 510 305 510 305 530 L 305 620 C 305 635 255 635 255 620 Z"/>
+    <path class="colorable" data-zone="window-3" fill="#fff"
+      d="M 495 530 C 495 510 545 510 545 530 L 545 620 C 545 635 495 635 495 620 Z"/>
+
+    <path d="M 400 550 L 400 700" stroke-width="3"/>
+
+    <path class="colorable" data-zone="cloud-l" fill="#fff"
+      d="M 120 200 C 105 200 95 188 100 174 C 105 160 122 156 134 162 C 140 142 168 138 180 156 C 194 146 218 154 220 176 C 234 178 242 192 234 202 C 226 210 212 210 202 208 C 194 218 166 220 154 208 C 146 210 136 210 120 200 Z"/>
+    <path class="colorable" data-zone="cloud-r" fill="#fff"
+      d="M 600 160 C 585 160 575 148 580 134 C 585 120 602 116 614 122 C 620 102 648 98 660 116 C 674 106 698 114 700 136 C 714 138 722 152 714 162 C 706 170 692 170 682 168 C 674 178 646 180 634 168 C 626 170 616 170 600 160 Z"/>
+  </g>
+</svg>
