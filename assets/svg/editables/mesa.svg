@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <g stroke="#2a2a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path class="colorable" data-zone="ground" fill="#fff"
+      d="M 20 730 Q 400 710 780 730 L 780 780 L 20 780 Z"/>
+    <path class="colorable" data-zone="flower-1" fill="#fff"
+      d="M 350 250 C 320 220 280 230 290 265 C 265 265 265 300 295 305 C 285 335 315 350 335 330 C 345 355 380 350 380 320 C 405 325 415 295 395 280 C 410 255 385 240 365 260 C 360 235 340 220 350 250 Z"/>
+    <circle class="colorable" data-zone="flower-1-center" fill="#fff" cx="340" cy="290" r="18"/>
+    <path class="colorable" data-zone="flower-2" fill="#fff"
+      d="M 450 250 C 420 220 380 230 390 265 C 365 265 365 300 395 305 C 385 335 415 350 435 330 C 445 355 480 350 480 320 C 505 325 515 295 495 280 C 510 255 485 240 465 260 C 460 235 440 220 450 250 Z"/>
+    <circle class="colorable" data-zone="flower-2-center" fill="#fff" cx="440" cy="290" r="18"/>
+    <path d="M 340 310 L 340 430 M 440 310 L 440 430" stroke-width="4"/>
+    <path class="colorable" data-zone="leaf-l" fill="#fff"
+      d="M 340 360 C 300 350 290 380 310 395 C 330 400 340 380 340 360 Z"/>
+    <path class="colorable" data-zone="leaf-r" fill="#fff"
+      d="M 440 370 C 480 360 490 390 470 405 C 450 410 440 390 440 370 Z"/>
+    <path class="colorable" data-zone="vase" fill="#fff"
+      d="M 350 420 L 350 450 C 330 470 320 510 325 550 C 330 590 360 615 390 615 C 420 615 450 590 455 550 C 460 510 450 470 430 450 L 430 420 Z"/>
+    <path class="colorable" data-zone="table-top" fill="#fff"
+      d="M 80 620 L 720 620 L 730 680 L 70 680 Z"/>
+    <path class="colorable" data-zone="table-leg-l" fill="#fff"
+      d="M 130 680 L 130 760 L 190 760 L 190 680 Z"/>
+    <path class="colorable" data-zone="table-leg-r" fill="#fff"
+      d="M 610 680 L 610 760 L 670 760 L 670 680 Z"/>
+    <path d="M 90 645 L 710 645" stroke-width="2" stroke-dasharray="10 8"/>
+  </g>
+</svg>
