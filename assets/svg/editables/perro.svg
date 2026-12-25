@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <g stroke="#2a2a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path class="colorable" data-zone="ground" fill="#fff"
+      d="M 20 700 Q 400 680 780 700 L 780 780 L 20 780 Z"/>
+    <g class="anim-tail">
+      <path class="colorable" data-zone="tail" fill="#fff"
+        d="M 560 480 C 640 460 700 420 690 360 C 685 340 660 335 655 355 C 650 380 640 405 605 425 C 580 440 560 450 545 460 Z"/>
+    </g>
+    <path class="colorable" data-zone="body" fill="#fff"
+      d="M 240 400 C 195 460 180 560 195 645 C 210 705 265 740 400 740 C 535 740 590 705 605 645 C 620 560 605 460 560 400 Z"/>
+    <path class="colorable" data-zone="belly" fill="#fff"
+      d="M 300 500 C 285 560 295 620 330 660 C 360 690 440 690 470 660 C 505 620 515 560 500 500 C 460 530 340 530 300 500 Z"/>
+    <path class="colorable" data-zone="front-leg-l" fill="#fff"
+      d="M 255 640 C 245 690 250 725 265 735 L 335 735 C 348 725 350 690 340 640 Z"/>
+    <path class="colorable" data-zone="front-leg-r" fill="#fff"
+      d="M 545 640 C 555 690 550 725 535 735 L 465 735 C 452 725 450 690 460 640 Z"/>
+    <path class="colorable" data-zone="paw-l" fill="#fff"
+      d="M 245 725 C 235 745 245 770 285 770 C 325 770 350 755 348 730 Z"/>
+    <path class="colorable" data-zone="paw-r" fill="#fff"
+      d="M 555 725 C 565 745 555 770 515 770 C 475 770 450 755 452 730 Z"/>
+    <g class="anim-head">
+      <path class="colorable" data-zone="ear-l" fill="#fff"
+        d="M 230 180 C 180 220 170 320 195 380 C 210 410 250 420 275 400 C 290 385 295 355 285 330 C 265 275 265 220 250 185 Z"/>
+      <path class="colorable" data-zone="ear-r" fill="#fff"
+        d="M 570 180 C 620 220 630 320 605 380 C 590 410 550 420 525 400 C 510 385 505 355 515 330 C 535 275 535 220 550 185 Z"/>
+      <path class="colorable" data-zone="head" fill="#fff"
+        d="M 400 155 C 290 155 235 230 235 320 C 235 400 290 465 400 470 C 510 465 565 400 565 320 C 565 230 510 155 400 155 Z"/>
+      <path class="colorable" data-zone="snout" fill="#fff"
+        d="M 400 360 C 320 360 285 400 285 445 C 285 490 340 525 400 525 C 460 525 515 490 515 445 C 515 400 480 360 400 360 Z"/>
+      <path class="colorable" data-zone="nose" fill="#fff"
+        d="M 400 380 C 375 380 360 395 365 415 C 372 440 390 448 400 452 C 410 448 428 440 435 415 C 440 395 425 380 400 380 Z"/>
+      <g class="anim-blink">
+        <ellipse class="colorable" data-zone="eye-l" cx="320" cy="285" rx="38" ry="42" fill="#fff"/>
+        <ellipse class="colorable" data-zone="eye-r" cx="480" cy="285" rx="38" ry="42" fill="#fff"/>
+        <ellipse cx="320" cy="290" rx="18" ry="22" fill="#2a2a2a" stroke="none"/>
+        <ellipse cx="480" cy="290" rx="18" ry="22" fill="#2a2a2a" stroke="none"/>
+        <circle cx="312" cy="278" r="7" fill="white" stroke="none"/>
+        <circle cx="472" cy="278" r="7" fill="white" stroke="none"/>
+      </g>
+      <path d="M 400 452 C 400 490 375 510 340 505 M 400 452 C 400 490 425 510 460 505" stroke-width="4"/>
+      <path class="colorable" data-zone="tongue" fill="#fff"
+        d="M 385 500 C 375 540 380 570 400 575 C 420 570 425 540 415 500 Z"/>
+    </g>
+  </g>
+</svg>
