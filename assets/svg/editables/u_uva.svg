@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <g stroke="#2a2a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path class="colorable" data-zone="ground" fill="#fff"
+      d="M 20 720 Q 400 700 780 720 L 780 780 L 20 780 Z"/>
+
+    <circle class="colorable" data-zone="sun" cx="650" cy="140" r="62" fill="#fff"/>
+    <path d="M 650 50 L 650 70 M 650 210 L 650 230 M 560 140 L 580 140 M 720 140 L 740 140 M 585 75 L 599 89 M 715 75 L 701 89 M 585 205 L 599 191 M 715 205 L 701 191" stroke-width="4"/>
+
+    <path d="M 400 160 C 400 200 405 240 410 280 C 415 320 410 360 400 400" stroke-width="7" fill="none"/>
+
+    <path class="colorable" data-zone="leaf-1" fill="#fff"
+      d="M 400 280 C 340 260 290 290 300 340 C 310 385 360 405 400 385 C 425 375 450 350 455 320 C 458 295 445 280 420 280 Z"/>
+    <path d="M 400 280 C 415 320 420 350 415 380 M 400 315 L 380 330 M 405 340 L 430 350" stroke-width="3"/>
+
+    <path class="colorable" data-zone="leaf-2" fill="#fff"
+      d="M 400 300 C 445 280 490 295 495 335 C 500 370 470 395 435 390 C 415 385 405 370 405 350 C 405 330 400 315 400 300 Z"/>
+    <path d="M 400 300 C 430 330 445 355 445 385 M 420 330 L 440 325 M 428 355 L 450 360" stroke-width="3"/>
+
+    <circle class="colorable" data-zone="grape-1" cx="400" cy="430" r="42" fill="#fff"/>
+    <circle class="colorable" data-zone="grape-2" cx="340" cy="475" r="42" fill="#fff"/>
+    <circle class="colorable" data-zone="grape-3" cx="460" cy="475" r="42" fill="#fff"/>
+    <circle class="colorable" data-zone="grape-4" cx="290" cy="530" r="42" fill="#fff"/>
+    <circle class="colorable" data-zone="grape-5" cx="400" cy="525" r="42" fill="#fff"/>
+    <circle class="colorable" data-zone="grape-6" cx="510" cy="530" r="42" fill="#fff"/>
+    <circle class="colorable" data-zone="grape-7" cx="340" cy="580" r="42" fill="#fff"/>
+    <circle class="colorable" data-zone="grape-8" cx="460" cy="580" r="42" fill="#fff"/>
+    <circle class="colorable" data-zone="grape-9" cx="400" cy="630" r="42" fill="#fff"/>
+
+    <circle cx="388" cy="418" r="8" fill="white" stroke="none" opacity="0.8"/>
+    <circle cx="328" cy="463" r="8" fill="white" stroke="none" opacity="0.8"/>
+    <circle cx="448" cy="463" r="8" fill="white" stroke="none" opacity="0.8"/>
+    <circle cx="278" cy="518" r="8" fill="white" stroke="none" opacity="0.8"/>
+    <circle cx="388" cy="513" r="8" fill="white" stroke="none" opacity="0.8"/>
+    <circle cx="498" cy="518" r="8" fill="white" stroke="none" opacity="0.8"/>
+    <circle cx="328" cy="568" r="8" fill="white" stroke="none" opacity="0.8"/>
+    <circle cx="448" cy="568" r="8" fill="white" stroke="none" opacity="0.8"/>
+    <circle cx="388" cy="618" r="8" fill="white" stroke="none" opacity="0.8"/>
+
+    <path d="M 100 720 C 106 700 116 696 120 720 M 660 716 C 666 696 676 692 680 716 M 720 716 C 726 698 734 694 738 716" stroke-width="4"/>
+  </g>
+</svg>
