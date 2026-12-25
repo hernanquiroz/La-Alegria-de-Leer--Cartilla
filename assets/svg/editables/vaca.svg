@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <g stroke="#2a2a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path class="colorable" data-zone="ground" fill="#fff"
+      d="M 20 700 Q 400 680 780 700 L 780 780 L 20 780 Z"/>
+    <g class="anim-tail">
+      <path class="colorable" data-zone="tail" fill="#fff"
+        d="M 620 400 C 690 400 720 460 700 530 C 690 565 665 570 660 555 C 655 540 675 515 670 490 C 665 465 640 450 615 445 Z"/>
+    </g>
+    <path class="colorable" data-zone="body" fill="#fff"
+      d="M 300 370 C 240 380 190 430 185 500 C 180 580 220 660 300 680 C 400 700 520 700 600 680 C 660 660 690 590 685 510 C 680 430 640 380 590 375 Z"/>
+    <path class="colorable" data-zone="spot-1" fill="#fff"
+      d="M 320 420 C 280 425 260 470 275 515 C 290 555 330 570 370 555 C 400 540 415 500 405 460 C 395 425 360 415 320 420 Z"/>
+    <path class="colorable" data-zone="spot-2" fill="#fff"
+      d="M 520 440 C 485 445 465 480 475 515 C 485 545 520 560 555 545 C 585 530 595 495 580 465 C 565 445 545 435 520 440 Z"/>
+    <path class="colorable" data-zone="spot-3" fill="#fff"
+      d="M 440 590 C 405 590 385 615 390 645 C 395 670 425 680 455 675 C 485 670 500 645 495 620 C 490 600 465 585 440 590 Z"/>
+    <path class="colorable" data-zone="leg-1" fill="#fff"
+      d="M 265 665 C 250 700 250 740 265 760 L 325 760 C 340 740 340 700 325 665 Z"/>
+    <path class="colorable" data-zone="leg-2" fill="#fff"
+      d="M 355 665 C 345 700 345 740 355 760 L 415 760 C 425 740 425 700 415 665 Z"/>
+    <path class="colorable" data-zone="leg-3" fill="#fff"
+      d="M 490 665 C 480 700 480 740 490 760 L 550 760 C 565 740 565 700 550 665 Z"/>
+    <path class="colorable" data-zone="leg-4" fill="#fff"
+      d="M 580 665 C 570 700 570 740 580 760 L 645 760 C 660 740 660 700 645 665 Z"/>
+    <path d="M 270 760 L 275 775 M 295 760 L 293 775 M 320 760 L 323 775 M 360 760 L 365 775 M 385 760 L 385 775 M 410 760 L 415 775 M 495 760 L 500 775 M 520 760 L 520 775 M 545 760 L 550 775 M 585 760 L 590 775 M 615 760 L 615 775 M 640 760 L 643 775" stroke-width="3"/>
+    <g class="anim-head">
+      <path class="colorable" data-zone="ear-l" fill="#fff"
+        d="M 165 280 C 120 275 105 305 115 340 C 130 365 175 365 190 340 Z"/>
+      <path class="colorable" data-zone="ear-r" fill="#fff"
+        d="M 355 280 C 400 275 415 305 405 340 C 390 365 345 365 330 340 Z"/>
+      <path class="colorable" data-zone="horn-l" fill="#fff"
+        d="M 195 230 C 175 190 175 165 185 155 C 200 145 220 165 225 195 C 230 215 225 230 220 240 Z"/>
+      <path class="colorable" data-zone="horn-r" fill="#fff"
+        d="M 325 230 C 345 190 345 165 335 155 C 320 145 300 165 295 195 C 290 215 295 230 300 240 Z"/>
+      <path class="colorable" data-zone="head" fill="#fff"
+        d="M 260 220 C 195 220 155 265 155 330 C 155 395 200 440 260 445 C 320 440 365 395 365 330 C 365 265 325 220 260 220 Z"/>
+      <path class="colorable" data-zone="snout" fill="#fff"
+        d="M 260 375 C 210 375 175 400 175 430 C 175 460 210 480 260 480 C 310 480 345 460 345 430 C 345 400 310 375 260 375 Z"/>
+      <ellipse cx="235" cy="425" rx="12" ry="9" fill="#2a2a2a" stroke="none"/>
+      <ellipse cx="285" cy="425" rx="12" ry="9" fill="#2a2a2a" stroke="none"/>
+      <g class="anim-blink">
+        <ellipse class="colorable" data-zone="eye-l" cx="215" cy="315" rx="18" ry="22" fill="#fff"/>
+        <ellipse class="colorable" data-zone="eye-r" cx="305" cy="315" rx="18" ry="22" fill="#fff"/>
+        <circle cx="217" cy="318" r="8" fill="#2a2a2a" stroke="none"/>
+        <circle cx="307" cy="318" r="8" fill="#2a2a2a" stroke="none"/>
+        <circle cx="213" cy="312" r="3" fill="white" stroke="none"/>
+        <circle cx="303" cy="312" r="3" fill="white" stroke="none"/>
+      </g>
+    </g>
+  </g>
+</svg>
