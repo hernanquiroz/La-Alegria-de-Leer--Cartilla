@@ -256,9 +256,18 @@ def build_plana_svg(rows, letter_color="#2a2a2a", trace_color="#c8c8c8"):
         y_mid = i * row_h + row_h * 0.55
         y_bot = i * row_h + row_h * 0.9
 
-        parts.append(f'<line x1="20" y1="{y_top:.1f}" x2="780" y2="{y_top:.1f}" stroke="#b0b0b0" stroke-width="1.5"/>')
-        parts.append(f'<line x1="20" y1="{y_mid:.1f}" x2="780" y2="{y_mid:.1f}" stroke="#b0b0b0" stroke-width="1.5" stroke-dasharray="6 5"/>')
-        parts.append(f'<line x1="20" y1="{y_bot:.1f}" x2="780" y2="{y_bot:.1f}" stroke="#b0b0b0" stroke-width="1.5"/>')
+        parts.append(
+            f'<line x1="20" y1="{y_top:.1f}" x2="780" y2="{y_top:.1f}" '
+            f'stroke="#b0b0b0" stroke-width="1.5"/>'
+        )
+        parts.append(
+            f'<line x1="20" y1="{y_mid:.1f}" x2="780" y2="{y_mid:.1f}" '
+            f'stroke="#b0b0b0" stroke-width="1.5" stroke-dasharray="6 5"/>'
+        )
+        parts.append(
+            f'<line x1="20" y1="{y_bot:.1f}" x2="780" y2="{y_bot:.1f}" '
+            f'stroke="#b0b0b0" stroke-width="1.5"/>'
+        )
 
         font_size = row_h * 0.55
         baseline_y = y_bot - 5
